@@ -7577,6 +7577,43 @@
    "source": "pipeline",
    "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 0 la ventaja). Más cercano: Dane Sweeny (modelo 53 %, ventaja +2.8 %, cuota 2.01), falla: probabilidad 53 % < 61 %, ventaja +2.8 % < 3 %.",
    "updated": "2026-11-28 17:00 UTC"
+  },
+  "2026-11-29": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": 0.0752,
+       "fails": [
+        "probabilidad 18 % < 61 %"
+       ],
+       "model_prob": 0.1772,
+       "name": "Flavio Cobolli",
+       "price": 9.8,
+       "signal": "value_bet"
+      },
+      {
+       "edge": -0.0931,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -9.3 % < 3 %",
+        "cuota 1.04 < 1.30"
+       ],
+       "model_prob": 0.8685,
+       "name": "Carlos Alcaraz",
+       "price": 1.04,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Flavio Cobolli vs Carlos Alcaraz",
+     "time": "2026-11-29 17:10:00+00:00"
+    }
+   ],
+   "n_matches": 1,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Flavio Cobolli (modelo 18 %, ventaja +7.5 %, cuota 9.80), falla: probabilidad 18 % < 61 %.",
+   "updated": "2026-11-29 16:40 UTC"
   }
  }
 }
