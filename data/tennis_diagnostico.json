@@ -7606,14 +7606,14 @@
       }
      ],
      "teams": "Flavio Cobolli vs Carlos Alcaraz",
-     "time": "2026-11-29 17:10:00+00:00"
+     "time": "2026-11-29 17:20:00+00:00"
     }
    ],
    "n_matches": 1,
    "pick": null,
    "source": "pipeline",
    "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Flavio Cobolli (modelo 18 %, ventaja +7.5 %, cuota 9.80), falla: probabilidad 18 % < 61 %.",
-   "updated": "2026-11-29 16:40 UTC"
+   "updated": "2026-11-29 17:01 UTC"
   }
  }
 }
