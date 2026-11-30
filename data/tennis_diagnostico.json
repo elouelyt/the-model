@@ -7614,6 +7614,14 @@
    "source": "pipeline",
    "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Flavio Cobolli (modelo 18 %, ventaja +7.5 %, cuota 9.80), falla: probabilidad 18 % < 61 %.",
    "updated": "2026-11-29 17:01 UTC"
+  },
+  "2026-11-30": {
+   "matches": [],
+   "n_matches": 0,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
+   "updated": "2026-11-30 17:01 UTC"
   }
  }
 }
