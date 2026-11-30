@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T06:00:02.603321+00:00",
+  "timestamp": "2026-11-30T06:00:04.216016+00:00",
   "source": "ESPN Core API (ATP + WTA)",
   "player_count": 300,
   "rankings": {
@@ -127,17 +127,17 @@
       "rank": 31,
       "points": 1595
     },
-    "Arthur Fery": {
-      "rank": 32,
-      "points": 1507
-    },
     "Ignacio Buse": {
-      "rank": 33,
+      "rank": 32,
       "points": 1495
     },
     "Luca Van Assche": {
-      "rank": 34,
+      "rank": 33,
       "points": 1492
+    },
+    "Arthur Fery": {
+      "rank": 34,
+      "points": 1485
     },
     "Alex Michelsen": {
       "rank": 35,
@@ -167,13 +167,13 @@
       "rank": 41,
       "points": 1241
     },
-    "Daniel Merida": {
-      "rank": 42,
-      "points": 1237
-    },
     "Matteo Berrettini": {
-      "rank": 43,
+      "rank": 42,
       "points": 1223
+    },
+    "Daniel Merida": {
+      "rank": 43,
+      "points": 1220
     },
     "Zizou Bergs": {
       "rank": 44,
@@ -231,51 +231,51 @@
       "rank": 57,
       "points": 920
     },
-    "Rinky Hijikata": {
-      "rank": 58,
-      "points": 909
-    },
     "Tomas Machac": {
-      "rank": 59,
+      "rank": 58,
       "points": 899
     },
     "Adrian Mannarino": {
-      "rank": 60,
+      "rank": 59,
       "points": 898
     },
     "Adolfo Daniel Vallejo": {
-      "rank": 61,
+      "rank": 60,
       "points": 897
     },
     "Mattia Bellucci": {
-      "rank": 62,
+      "rank": 61,
       "points": 879
     },
     "Fabian Marozsan": {
-      "rank": 63,
+      "rank": 62,
       "points": 875
     },
     "Miomir Kecmanovic": {
-      "rank": 64,
+      "rank": 63,
       "points": 871
+    },
+    "Rinky Hijikata": {
+      "rank": 64,
+      "points": 848
     },
     "Camilo Ugo Carabelli": {
       "rank": 65,
       "points": 845
     },
-    "Facundo Diaz Acosta": {
-      "rank": 66,
-      "points": 836
-    },
     "Yannick Hanfmann": {
-      "rank": 67,
+      "rank": 66,
       "points": 835
     },
     "Ethan Quinn": {
-      "rank": 68,
+      "rank": 67,
       "points": 831
     },
     "Vit Kopriva": {
+      "rank": 68,
+      "points": 828
+    },
+    "Facundo Diaz Acosta": {
       "rank": 69,
       "points": 828
     },
@@ -327,35 +327,35 @@
       "rank": 81,
       "points": 725
     },
-    "Toby Samuel": {
+    "Nikoloz Basilashvili": {
       "rank": 82,
-      "points": 722
+      "points": 696
     },
     "James Duckworth": {
       "rank": 83,
-      "points": 707
-    },
-    "Nikoloz Basilashvili": {
-      "rank": 84,
-      "points": 696
+      "points": 693
     },
     "Aleksandar Kovacevic": {
-      "rank": 85,
+      "rank": 84,
       "points": 693
     },
     "Coleman Wong": {
-      "rank": 86,
+      "rank": 85,
       "points": 692
     },
     "Kyrian Jacquet": {
-      "rank": 87,
+      "rank": 86,
       "points": 688
     },
     "Thiago Seyboth Wild": {
-      "rank": 88,
+      "rank": 87,
       "points": 680
     },
     "Dino Prizmic": {
+      "rank": 88,
+      "points": 679
+    },
+    "Toby Samuel": {
       "rank": 89,
       "points": 679
     },
@@ -455,21 +455,21 @@
       "rank": 113,
       "points": 530
     },
-    "Jan Choinski": {
+    "Clement Chidekh": {
       "rank": 114,
       "points": 527
     },
-    "Henrique Rocha": {
+    "Jan Choinski": {
       "rank": 115,
-      "points": 527
+      "points": 520
     },
-    "Clement Chidekh": {
+    "Henrique Rocha": {
       "rank": 116,
-      "points": 527
+      "points": 520
     },
-    "Nicolas Mejia": {
+    "Dane Sweeny": {
       "rank": 117,
-      "points": 521
+      "points": 512
     },
     "Christopher O'Connell": {
       "rank": 118,
@@ -491,89 +491,89 @@
       "rank": 122,
       "points": 491
     },
-    "Dane Sweeny": {
-      "rank": 123,
-      "points": 481
-    },
     "Emilio Nava": {
-      "rank": 124,
+      "rank": 123,
       "points": 477
     },
     "Borna Gojo": {
-      "rank": 125,
+      "rank": 124,
       "points": 469
     },
     "Francesco Passaro": {
-      "rank": 126,
+      "rank": 125,
       "points": 465
     },
     "Sho Shimabukuro": {
-      "rank": 127,
+      "rank": 126,
       "points": 457
     },
     "Laslo Djere": {
-      "rank": 128,
+      "rank": 127,
       "points": 454
     },
     "Alexei Popyrin": {
-      "rank": 129,
+      "rank": 128,
       "points": 448
     },
-    "Shintaro Mochizuki": {
+    "Nicolas Mejia": {
+      "rank": 129,
+      "points": 446
+    },
+    "Tristan Schoolkate": {
       "rank": 130,
+      "points": 445
+    },
+    "Shintaro Mochizuki": {
+      "rank": 131,
       "points": 444
     },
     "Max Alcala Gurri": {
-      "rank": 131,
+      "rank": 132,
       "points": 442
     },
     "Nikolas Sanchez Izquierdo": {
-      "rank": 132,
+      "rank": 133,
       "points": 438
     },
     "Stefanos Sakellaridis": {
-      "rank": 133,
+      "rank": 134,
       "points": 431
     },
     "Moise Kouame": {
-      "rank": 134,
-      "points": 429
-    },
-    "Gustavo Heide": {
       "rank": 135,
       "points": 429
     },
-    "Grigor Dimitrov": {
+    "Gustavo Heide": {
       "rank": 136,
+      "points": 429
+    },
+    "Grigor Dimitrov": {
+      "rank": 137,
       "points": 422
     },
     "Francisco Comesana": {
-      "rank": 137,
+      "rank": 138,
       "points": 421
     },
     "Rei Sakamoto": {
-      "rank": 138,
+      "rank": 139,
       "points": 420
     },
     "Soonwoo Kwon": {
-      "rank": 139,
+      "rank": 140,
       "points": 419
     },
     "Aleksandar Vukic": {
-      "rank": 140,
+      "rank": 141,
       "points": 418
     },
     "Federico Cina": {
-      "rank": 141,
+      "rank": 142,
       "points": 415
     },
     "Giovanni Mpetshi Perricard": {
-      "rank": 142,
-      "points": 411
-    },
-    "Tristan Schoolkate": {
       "rank": 143,
-      "points": 407
+      "points": 411
     },
     "Matej Dodig": {
       "rank": 144,
@@ -595,111 +595,111 @@
       "rank": 148,
       "points": 400
     },
-    "Elmer Moller": {
-      "rank": 149,
-      "points": 396
-    },
-    "Ilia Simakin": {
-      "rank": 150,
-      "points": 392
-    },
     "Vilius Gaubas": {
-      "rank": 151,
+      "rank": 149,
       "points": 389
     },
     "Darwin Blanch": {
-      "rank": 152,
+      "rank": 150,
       "points": 386
     },
     "Michael Mmoh": {
-      "rank": 153,
+      "rank": 151,
       "points": 386
     },
     "Liam Draxl": {
-      "rank": 154,
+      "rank": 152,
       "points": 379
     },
     "Dylan Dietrich": {
-      "rank": 155,
+      "rank": 153,
       "points": 379
     },
+    "Ilia Simakin": {
+      "rank": 154,
+      "points": 367
+    },
     "Tom Gentzsch": {
-      "rank": 156,
+      "rank": 155,
       "points": 363
     },
     "Lukas Neumayer": {
-      "rank": 157,
+      "rank": 156,
       "points": 362
     },
     "Alexandre Muller": {
-      "rank": 158,
+      "rank": 157,
       "points": 361
     },
     "Jack Draper": {
-      "rank": 159,
+      "rank": 158,
       "points": 360
     },
     "Zhizhen Zhang": {
-      "rank": 160,
+      "rank": 159,
       "points": 354
     },
     "Dusan Lajovic": {
-      "rank": 161,
+      "rank": 160,
       "points": 353
     },
     "Taro Daniel": {
-      "rank": 162,
+      "rank": 161,
       "points": 350
+    },
+    "Stan Wawrinka": {
+      "rank": 162,
+      "points": 343
     },
     "Jan Kumstat": {
       "rank": 163,
-      "points": 348
-    },
-    "Stan Wawrinka": {
-      "rank": 164,
-      "points": 343
+      "points": 341
     },
     "Gabriel Diallo": {
-      "rank": 165,
+      "rank": 164,
       "points": 339
     },
     "Pavel Kotov": {
-      "rank": 166,
+      "rank": 165,
       "points": 339
     },
     "Billy Harris": {
-      "rank": 167,
+      "rank": 166,
       "points": 339
     },
     "Andrea Guerrieri": {
-      "rank": 168,
+      "rank": 167,
       "points": 339
     },
     "Mark Lajal": {
-      "rank": 169,
+      "rank": 168,
       "points": 336
     },
     "Joel Schwaerzler": {
-      "rank": 170,
+      "rank": 169,
       "points": 334
     },
     "Gauthier Onclin": {
-      "rank": 171,
+      "rank": 170,
       "points": 333
     },
     "Nicolai Budkov Kjaer": {
-      "rank": 172,
+      "rank": 171,
       "points": 331
     },
     "Sascha Gueymard Wayenburg": {
-      "rank": 173,
+      "rank": 172,
       "points": 325
     },
     "Marco Cecchinato": {
-      "rank": 174,
+      "rank": 173,
       "points": 325
     },
     "Felix Balshaw": {
+      "rank": 174,
+      "points": 324
+    },
+    "Guido Ivan Justo": {
       "rank": 175,
       "points": 324
     },
@@ -711,69 +711,69 @@
       "rank": 177,
       "points": 320
     },
-    "Lautaro Midon": {
-      "rank": 178,
-      "points": 319
-    },
-    "Guido Ivan Justo": {
-      "rank": 179,
-      "points": 318
-    },
     "Chris Rodesch": {
-      "rank": 180,
+      "rank": 178,
       "points": 317
     },
     "Inaki Montes-De La Torre": {
-      "rank": 181,
+      "rank": 179,
       "points": 316
     },
     "Joao Lucas Reis Da Silva": {
-      "rank": 182,
+      "rank": 180,
+      "points": 315
+    },
+    "Diego Dedura": {
+      "rank": 181,
       "points": 315
     },
     "Clement Tabur": {
-      "rank": 183,
+      "rank": 182,
       "points": 308
     },
     "Gonzalo Bueno": {
-      "rank": 184,
-      "points": 307
-    },
-    "Diego Dedura": {
-      "rank": 185,
+      "rank": 183,
       "points": 307
     },
     "Matheus Pucinelli De Almeida": {
-      "rank": 186,
+      "rank": 184,
       "points": 305
     },
     "Stefano Travaglia": {
-      "rank": 187,
+      "rank": 185,
       "points": 305
     },
     "Harold Mayot": {
-      "rank": 188,
+      "rank": 186,
       "points": 304
     },
-    "Keegan Smith": {
-      "rank": 189,
-      "points": 303
-    },
-    "Jack Pinnington Jones": {
-      "rank": 190,
+    "Elmer Moller": {
+      "rank": 187,
       "points": 302
     },
-    "Juan Carlos Prado Angelo": {
-      "rank": 191,
-      "points": 298
+    "Jack Pinnington Jones": {
+      "rank": 188,
+      "points": 302
     },
     "Alexis Galarneau": {
-      "rank": 192,
+      "rank": 189,
       "points": 297
     },
     "Tristan Boyer": {
-      "rank": 193,
+      "rank": 190,
       "points": 296
+    },
+    "Juan Manuel La Serna": {
+      "rank": 191,
+      "points": 294
+    },
+    "Keegan Smith": {
+      "rank": 192,
+      "points": 292
+    },
+    "David Jorda Sanchis": {
+      "rank": 193,
+      "points": 290
     },
     "Timofey Skatov": {
       "rank": 194,
@@ -799,63 +799,63 @@
       "rank": 199,
       "points": 285
     },
-    "David Jorda Sanchis": {
+    "Henry Searle": {
       "rank": 200,
-      "points": 284
+      "points": 281
     },
     "J.J. Wolf": {
       "rank": 201,
       "points": 280
     },
-    "Matteo Martineau": {
+    "Franco Roncadelli": {
       "rank": 202,
       "points": 279
     },
-    "Tomas Barrios Vera": {
+    "Matteo Martineau": {
       "rank": 203,
-      "points": 278
+      "points": 279
     },
-    "Braden Shick": {
+    "Tomas Barrios Vera": {
       "rank": 204,
       "points": 278
     },
-    "Daniil Glinka": {
+    "Braden Shick": {
       "rank": 205,
       "points": 278
     },
-    "Marvin Moeller": {
+    "Daniil Glinka": {
       "rank": 206,
+      "points": 278
+    },
+    "Lautaro Midon": {
+      "rank": 207,
+      "points": 275
+    },
+    "Marvin Moeller": {
+      "rank": 208,
       "points": 274
     },
-    "Facundo Mena": {
-      "rank": 207,
+    "Juan Carlos Prado Angelo": {
+      "rank": 209,
       "points": 273
     },
     "Rio Noguchi": {
-      "rank": 208,
+      "rank": 210,
       "points": 272
     },
     "Oliver Tarvet": {
-      "rank": 209,
+      "rank": 211,
       "points": 270
     },
-    "Franco Roncadelli": {
-      "rank": 210,
-      "points": 269
-    },
     "Pol Martin Tiffon": {
-      "rank": 211,
+      "rank": 212,
       "points": 268
     },
-    "Juan Manuel La Serna": {
-      "rank": 212,
-      "points": 264
+    "Kimmer Coppejans": {
+      "rank": 213,
+      "points": 267
     },
     "Andy Andrade": {
-      "rank": 213,
-      "points": 261
-    },
-    "Max Houkes": {
       "rank": 214,
       "points": 261
     },
@@ -863,125 +863,125 @@
       "rank": 215,
       "points": 261
     },
-    "Kimmer Coppejans": {
+    "Matthew Dellavedova": {
       "rank": 216,
       "points": 259
     },
-    "Alex Bolt": {
-      "rank": 217,
-      "points": 257
-    },
     "Colton Smith": {
-      "rank": 218,
-      "points": 256
-    },
-    "Henry Searle": {
-      "rank": 219,
+      "rank": 217,
       "points": 256
     },
     "Raul Brancaccio": {
-      "rank": 220,
+      "rank": 218,
       "points": 256
     },
     "Remy Bertola": {
-      "rank": 221,
+      "rank": 219,
       "points": 255
     },
     "Ilya Ivashka": {
-      "rank": 222,
+      "rank": 220,
       "points": 254
     },
     "Aidan Mayo": {
-      "rank": 223,
-      "points": 254
-    },
-    "Matthew Dellavedova": {
-      "rank": 224,
+      "rank": 221,
       "points": 254
     },
     "Thiago Monteiro": {
-      "rank": 225,
+      "rank": 222,
       "points": 253
     },
     "Alex Barrena": {
-      "rank": 226,
+      "rank": 223,
       "points": 253
     },
-    "Felix Gill": {
-      "rank": 227,
+    "Facundo Mena": {
+      "rank": 224,
       "points": 251
     },
-    "Federico Agustin Gomez": {
-      "rank": 228,
+    "Marat Sharipov": {
+      "rank": 225,
       "points": 250
     },
-    "Marat Sharipov": {
-      "rank": 229,
+    "Genaro Alberto Olivieri": {
+      "rank": 226,
       "points": 250
     },
     "Maxim Mrva": {
-      "rank": 230,
+      "rank": 227,
       "points": 249
     },
-    "Harry Wendelken": {
+    "Max Houkes": {
+      "rank": 228,
+      "points": 248
+    },
+    "Daniel Rincon": {
+      "rank": 229,
+      "points": 248
+    },
+    "Alex Bolt": {
+      "rank": 230,
+      "points": 247
+    },
+    "Omar Jasika": {
       "rank": 231,
       "points": 247
     },
-    "Juan Pablo Varillas": {
-      "rank": 232,
-      "points": 247
-    },
     "Francesco Maestrelli": {
-      "rank": 233,
+      "rank": 232,
       "points": 246
     },
     "Jay Friend": {
-      "rank": 234,
+      "rank": 233,
       "points": 246
     },
-    "Daniel Rincon": {
-      "rank": 235,
-      "points": 244
-    },
-    "Philip Henning": {
-      "rank": 236,
-      "points": 244
-    },
     "Juncheng Shang": {
-      "rank": 237,
+      "rank": 234,
       "points": 242
     },
-    "Genaro Alberto Olivieri": {
-      "rank": 238,
-      "points": 242
-    },
-    "Michele Ribecai": {
-      "rank": 239,
+    "Felipe Meligeni Alves": {
+      "rank": 235,
       "points": 242
     },
     "Luca Nardi": {
-      "rank": 240,
+      "rank": 236,
       "points": 241
     },
     "Max Hans Rehberg": {
-      "rank": 241,
+      "rank": 237,
       "points": 241
     },
     "Alejandro Moro Canas": {
-      "rank": 242,
+      "rank": 238,
       "points": 241
     },
+    "Harry Wendelken": {
+      "rank": 239,
+      "points": 240
+    },
+    "Philip Henning": {
+      "rank": 240,
+      "points": 239
+    },
     "Pierre-Hugues Herbert": {
-      "rank": 243,
+      "rank": 241,
       "points": 238
     },
     "Yosuke Watanuki": {
-      "rank": 244,
+      "rank": 242,
+      "points": 238
+    },
+    "Michele Ribecai": {
+      "rank": 243,
       "points": 238
     },
     "Maks Kasnikowski": {
-      "rank": 245,
+      "rank": 244,
       "points": 237
+    },
+    "Juan Pablo Varillas": {
+      "rank": 245,
+      "points": 235
     },
     "Roberto Bautista Agut": {
       "rank": 246,
@@ -995,11 +995,11 @@
       "rank": 248,
       "points": 231
     },
-    "Chun-Hsin Tseng": {
+    "Felix Gill": {
       "rank": 249,
-      "points": 228
+      "points": 230
     },
-    "Omar Jasika": {
+    "Chun-Hsin Tseng": {
       "rank": 250,
       "points": 228
     },
@@ -1007,31 +1007,31 @@
       "rank": 251,
       "points": 227
     },
-    "Vitaliy Sachko": {
+    "Filippo Romano": {
       "rank": 252,
-      "points": 225
+      "points": 227
     },
-    "Sumit Nagal": {
+    "Vitaliy Sachko": {
       "rank": 253,
       "points": 225
     },
-    "Cristian Garin": {
+    "Sumit Nagal": {
       "rank": 254,
+      "points": 225
+    },
+    "Cristian Garin": {
+      "rank": 255,
       "points": 224
     },
     "Eliot Spizzirri": {
-      "rank": 255,
-      "points": 223
-    },
-    "Rodrigo Pacheco Mendez": {
       "rank": 256,
       "points": 223
     },
-    "Abdullah Shelbayh": {
+    "Rodrigo Pacheco Mendez": {
       "rank": 257,
-      "points": 221
+      "points": 223
     },
-    "Filippo Romano": {
+    "Abdullah Shelbayh": {
       "rank": 258,
       "points": 221
     },
@@ -1039,167 +1039,167 @@
       "rank": 259,
       "points": 220
     },
-    "Stefan Kozlov": {
-      "rank": 260,
-      "points": 219
-    },
     "Sebastian Gorzny": {
-      "rank": 261,
+      "rank": 260,
       "points": 218
     },
     "Dominic Stricker": {
-      "rank": 262,
+      "rank": 261,
       "points": 217
     },
     "Yu Hsiou Hsu": {
-      "rank": 263,
+      "rank": 262,
       "points": 217
     },
     "Gianluca Cadenasso": {
-      "rank": 264,
+      "rank": 263,
       "points": 216
     },
     "Calvin Hemery": {
-      "rank": 265,
+      "rank": 264,
       "points": 216
     },
     "Mackenzie McDonald": {
-      "rank": 266,
+      "rank": 265,
       "points": 215
     },
     "Yi Zhou": {
-      "rank": 267,
+      "rank": 266,
       "points": 214
     },
     "Roberto Carballes Baena": {
-      "rank": 268,
+      "rank": 267,
       "points": 213
     },
-    "Alexander Ritschard": {
-      "rank": 269,
-      "points": 212
+    "Buvaysar Gadamauri": {
+      "rank": 268,
+      "points": 210
     },
     "Cezar Cretu": {
-      "rank": 270,
-      "points": 212
+      "rank": 269,
+      "points": 210
     },
-    "Buvaysar Gadamauri": {
-      "rank": 271,
+    "Stefan Kozlov": {
+      "rank": 270,
       "points": 210
     },
     "Valerio Aboian": {
-      "rank": 272,
+      "rank": 271,
       "points": 210
     },
-    "Jay Clarke": {
+    "Petr Bar Biryukov": {
+      "rank": 272,
+      "points": 209
+    },
+    "Thomas Faurel": {
       "rank": 273,
       "points": 208
     },
-    "Petr Bar Biryukov": {
+    "Juan Bautista Torres": {
       "rank": 274,
-      "points": 207
+      "points": 208
     },
     "Oriol Roca Batalla": {
       "rank": 275,
       "points": 205
     },
-    "Andrej Nedic": {
+    "Alexander Ritschard": {
       "rank": 276,
       "points": 204
     },
-    "Reilly Opelka": {
+    "Andrej Nedic": {
       "rank": 277,
-      "points": 200
+      "points": 204
     },
-    "Max Basing": {
+    "Reilly Opelka": {
       "rank": 278,
       "points": 200
     },
-    "Mili Poljicak": {
+    "Max Basing": {
       "rank": 279,
-      "points": 199
+      "points": 200
     },
-    "Hynek Barton": {
+    "Mili Poljicak": {
       "rank": 280,
       "points": 199
     },
-    "Zdenek Kolar": {
+    "Hynek Barton": {
       "rank": 281,
+      "points": 199
+    },
+    "Zdenek Kolar": {
+      "rank": 282,
       "points": 198
     },
     "Charles Broom": {
-      "rank": 282,
-      "points": 197
-    },
-    "Daniel Milavsky": {
       "rank": 283,
       "points": 197
     },
-    "Petr Nesterov": {
+    "Hayato Matsuoka": {
       "rank": 284,
+      "points": 197
+    },
+    "Daniel Milavsky": {
+      "rank": 285,
+      "points": 197
+    },
+    "Petr Nesterov": {
+      "rank": 286,
       "points": 196
     },
     "Fajing Sun": {
-      "rank": 285,
+      "rank": 287,
       "points": 196
     },
-    "Alastair Gray": {
-      "rank": 286,
-      "points": 195
-    },
     "Jonas Forejtek": {
-      "rank": 287,
+      "rank": 288,
       "points": 193
     },
     "Radu Mihai Papoe": {
-      "rank": 288,
+      "rank": 289,
       "points": 190
     },
-    "Filip Cristian Jianu": {
-      "rank": 289,
-      "points": 188
-    },
-    "Juan Bautista Torres": {
+    "Masamichi Imamura": {
       "rank": 290,
-      "points": 187
+      "points": 190
     },
-    "Florent Bax": {
+    "Joaquin Aguilar Cardozo": {
       "rank": 291,
-      "points": 187
-    },
-    "Georgii Kravchenko": {
-      "rank": 292,
-      "points": 187
-    },
-    "Thomas Faurel": {
-      "rank": 293,
       "points": 186
     },
     "Nick Hardt": {
-      "rank": 294,
+      "rank": 292,
       "points": 185
     },
     "Yanki Erel": {
-      "rank": 295,
+      "rank": 293,
       "points": 185
     },
-    "Stefan Dostanic": {
+    "Timo Legout": {
+      "rank": 294,
+      "points": 184
+    },
+    "Igor Marcondes": {
+      "rank": 295,
+      "points": 183
+    },
+    "Patrick Schoen": {
       "rank": 296,
+      "points": 182
+    },
+    "Stefan Dostanic": {
+      "rank": 297,
       "points": 181
     },
-    "Joaquin Aguilar Cardozo": {
-      "rank": 297,
-      "points": 180
-    },
-    "Lorenzo Giustino": {
+    "Martin Krumich": {
       "rank": 298,
       "points": 180
     },
-    "Martin Krumich": {
-      "rank": 299,
-      "points": 180
-    },
     "Mees Rottgering": {
+      "rank": 299,
+      "points": 179
+    },
+    "Dali Blanch": {
       "rank": 300,
       "points": 179
     }
