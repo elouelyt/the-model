@@ -7662,12 +7662,43 @@
    "updated": "2026-12-01 17:01 UTC"
   },
   "2026-12-02": {
-   "matches": [],
-   "n_matches": 0,
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.0358,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 25 % < 61 %",
+        "ventaja -3.6 % < 3 %"
+       ],
+       "model_prob": 0.2459,
+       "name": "Aleksandar Kovacevic",
+       "price": 3.55,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.0111,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -1.1 % < 3 %",
+        "cuota 1.27 < 1.30"
+       ],
+       "model_prob": 0.7763,
+       "name": "Taylor Fritz",
+       "price": 1.27,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Aleksandar Kovacevic vs Taylor Fritz",
+     "time": "2026-12-03 00:00:00+00:00"
+    }
+   ],
+   "n_matches": 1,
    "pick": null,
    "source": "pipeline",
-   "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
-   "updated": "2026-12-02 05:19 UTC"
+   "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 0 la ventaja). Más cercano: Taylor Fritz (modelo 78 %, ventaja -1.1 %, cuota 1.27), falla: el modelo marca «no apostar», ventaja -1.1 % < 3 %, cuota 1.27 < 1.30.",
+   "updated": "2026-12-02 17:01 UTC"
   }
  }
 }
