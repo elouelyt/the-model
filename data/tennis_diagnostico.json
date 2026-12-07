@@ -7707,6 +7707,44 @@
    "source": "pipeline",
    "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
    "updated": "2026-12-03 17:01 UTC"
+  },
+  "2026-12-07": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.0735,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 51 % < 61 %",
+        "ventaja -7.3 % < 3 %"
+       ],
+       "model_prob": 0.5113,
+       "name": "Federico Cina",
+       "price": 1.71,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0033,
+       "fails": [
+        "probabilidad 49 % < 61 %",
+        "ventaja +0.3 % < 3 %"
+       ],
+       "model_prob": 0.4887,
+       "name": "Darwin Blanch",
+       "price": 2.06,
+       "signal": "marginal"
+      }
+     ],
+     "teams": "Federico Cina vs Darwin Blanch",
+     "time": "2026-12-09 18:30:00+00:00"
+    }
+   ],
+   "n_matches": 1,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 0 la ventaja). Más cercano: Darwin Blanch (modelo 49 %, ventaja +0.3 %, cuota 2.06), falla: probabilidad 49 % < 61 %, ventaja +0.3 % < 3 %.",
+   "updated": "2026-12-07 17:01 UTC"
   }
  }
 }
