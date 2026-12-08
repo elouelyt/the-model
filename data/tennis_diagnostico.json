@@ -7808,26 +7808,26 @@
     {
      "players": [
       {
-       "edge": -0.0376,
+       "edge": -0.0439,
        "fails": [
         "el modelo marca «no apostar»",
-        "ventaja -3.8 % < 3 %"
+        "ventaja -4.4 % < 3 %"
        ],
-       "model_prob": 0.6474,
+       "model_prob": 0.6505,
        "name": "Martin Landaluce",
-       "price": 1.46,
+       "price": 1.44,
        "signal": "no_bet"
       },
       {
-       "edge": -0.0219,
+       "edge": -0.0146,
        "fails": [
         "el modelo marca «no apostar»",
         "probabilidad 36 % < 61 %",
-        "ventaja -2.2 % < 3 %"
+        "ventaja -1.5 % < 3 %"
        ],
        "model_prob": 0.3627,
        "name": "Joel Schwaerzler",
-       "price": 2.6,
+       "price": 2.65,
        "signal": "no_bet"
       }
      ],
@@ -7839,7 +7839,7 @@
    "pick": null,
    "source": "pipeline",
    "summary": "3 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Jan Kumstat (modelo 47 %, ventaja +4.1 %, cuota 2.34), falla: probabilidad 47 % < 61 %.",
-   "updated": "2026-12-08 17:01 UTC"
+   "updated": "2026-12-08 19:58 UTC"
   }
  }
 }
