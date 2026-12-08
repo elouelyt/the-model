@@ -7745,6 +7745,101 @@
    "source": "pipeline",
    "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 0 la ventaja). Más cercano: Darwin Blanch (modelo 49 %, ventaja +0.3 %, cuota 2.06), falla: probabilidad 49 % < 61 %, ventaja +0.3 % < 3 %.",
    "updated": "2026-12-07 21:19 UTC"
+  },
+  "2026-12-08": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.0986,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 54 % < 61 %",
+        "ventaja -9.9 % < 3 %"
+       ],
+       "model_prob": 0.5424,
+       "name": "Rei Sakamoto",
+       "price": 1.56,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0406,
+       "fails": [
+        "probabilidad 47 % < 61 %"
+       ],
+       "model_prob": 0.468,
+       "name": "Jan Kumstat",
+       "price": 2.34,
+       "signal": "marginal"
+      }
+     ],
+     "teams": "Rei Sakamoto vs Jan Kumstat",
+     "time": "2026-12-09 14:10:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0701,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 51 % < 61 %",
+        "ventaja -7.0 % < 3 %"
+       ],
+       "model_prob": 0.5113,
+       "name": "Federico Cina",
+       "price": 1.72,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0009,
+       "fails": [
+        "probabilidad 49 % < 61 %",
+        "ventaja +0.1 % < 3 %"
+       ],
+       "model_prob": 0.4887,
+       "name": "Darwin Blanch",
+       "price": 2.05,
+       "signal": "marginal"
+      }
+     ],
+     "teams": "Federico Cina vs Darwin Blanch",
+     "time": "2026-12-09 18:30:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0376,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -3.8 % < 3 %"
+       ],
+       "model_prob": 0.6474,
+       "name": "Martin Landaluce",
+       "price": 1.46,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.0219,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 36 % < 61 %",
+        "ventaja -2.2 % < 3 %"
+       ],
+       "model_prob": 0.3627,
+       "name": "Joel Schwaerzler",
+       "price": 2.6,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Martin Landaluce vs Joel Schwaerzler",
+     "time": "2026-12-09 19:40:00+00:00"
+    }
+   ],
+   "n_matches": 3,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "3 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Jan Kumstat (modelo 47 %, ventaja +4.1 %, cuota 2.34), falla: probabilidad 47 % < 61 %.",
+   "updated": "2026-12-08 17:01 UTC"
   }
  }
 }
