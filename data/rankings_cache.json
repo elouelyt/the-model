@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T06:00:02.968732+00:00",
+  "timestamp": "2026-12-09T20:28:05.074330+00:00",
   "source": "ESPN Core API (ATP + WTA)",
   "player_count": 300,
   "rankings": {
@@ -283,7 +283,7 @@
       "rank": 70,
       "points": 825
     },
-    "Martin Landaluce": {
+    "Martín Landaluce": {
       "rank": 71,
       "points": 822
     },
@@ -539,7 +539,7 @@
       "rank": 134,
       "points": 431
     },
-    "Moise Kouame": {
+    "Moïse Kouame": {
       "rank": 135,
       "points": 429
     },
@@ -567,7 +567,7 @@
       "rank": 141,
       "points": 418
     },
-    "Federico Cina": {
+    "Federico Cinà": {
       "rank": 142,
       "points": 415
     },
@@ -651,7 +651,7 @@
       "rank": 162,
       "points": 343
     },
-    "Jan Kumstat": {
+    "Jan Kumstát": {
       "rank": 163,
       "points": 341
     },
@@ -675,7 +675,7 @@
       "rank": 168,
       "points": 336
     },
-    "Joel Schwaerzler": {
+    "Joel Schwärzler": {
       "rank": 169,
       "points": 334
     },
