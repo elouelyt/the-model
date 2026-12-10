@@ -7848,6 +7848,102 @@
    "source": "pipeline",
    "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
    "updated": "2026-12-09 23:00 UTC"
+  },
+  "2026-12-10": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.1062,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 55 % < 61 %",
+        "ventaja -10.6 % < 3 %"
+       ],
+       "model_prob": 0.5474,
+       "name": "Federico Cina",
+       "price": 1.53,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0529,
+       "fails": [
+        "probabilidad 47 % < 61 %"
+       ],
+       "model_prob": 0.4678,
+       "name": "Joel Schwaerzler",
+       "price": 2.41,
+       "signal": "value_bet"
+      }
+     ],
+     "teams": "Federico Cina vs Joel Schwaerzler",
+     "time": "2026-12-10 18:30:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0341,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -3.4 % < 3 %"
+       ],
+       "model_prob": 0.6238,
+       "name": "Martin Landaluce",
+       "price": 1.52,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.0317,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 38 % < 61 %",
+        "ventaja -3.2 % < 3 %"
+       ],
+       "model_prob": 0.3815,
+       "name": "Darwin Blanch",
+       "price": 2.42,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Martin Landaluce vs Darwin Blanch",
+     "time": "2026-12-10 19:40:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0324,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 50 % < 61 %",
+        "ventaja -3.2 % < 3 %"
+       ],
+       "model_prob": 0.5024,
+       "name": "Moise Kouame",
+       "price": 1.87,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.0372,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 50 % < 61 %",
+        "ventaja -3.7 % < 3 %"
+       ],
+       "model_prob": 0.4976,
+       "name": "Rei Sakamoto",
+       "price": 1.87,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Moise Kouame vs Rei Sakamoto",
+     "time": "2026-12-11 13:00:00+00:00"
+    }
+   ],
+   "n_matches": 3,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "3 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Joel Schwaerzler (modelo 47 %, ventaja +5.3 %, cuota 2.41), falla: probabilidad 47 % < 61 %.",
+   "updated": "2026-12-10 17:01 UTC"
   }
  }
 }
