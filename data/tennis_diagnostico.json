@@ -7944,6 +7944,73 @@
    "source": "pipeline",
    "summary": "3 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 1 la ventaja). Más cercano: Joel Schwaerzler (modelo 47 %, ventaja +5.3 %, cuota 2.41), falla: probabilidad 47 % < 61 %.",
    "updated": "2026-12-10 17:01 UTC"
+  },
+  "2026-12-11": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.0647,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -6.5 % < 3 %"
+       ],
+       "model_prob": 0.6249,
+       "name": "Martin Landaluce",
+       "price": 1.45,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0141,
+       "fails": [
+        "probabilidad 39 % < 61 %",
+        "ventaja +1.4 % < 3 %"
+       ],
+       "model_prob": 0.3914,
+       "name": "Federico Cina",
+       "price": 2.65,
+       "signal": "marginal"
+      }
+     ],
+     "teams": "Martin Landaluce vs Federico Cina",
+     "time": "2026-12-11 18:30:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0324,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 50 % < 61 %",
+        "ventaja -3.2 % < 3 %"
+       ],
+       "model_prob": 0.5024,
+       "name": "Moise Kouame",
+       "price": 1.87,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.0372,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 50 % < 61 %",
+        "ventaja -3.7 % < 3 %"
+       ],
+       "model_prob": 0.4976,
+       "name": "Rei Sakamoto",
+       "price": 1.87,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Moise Kouame vs Rei Sakamoto",
+     "time": "2026-12-11 14:10:00+00:00"
+    }
+   ],
+   "n_matches": 2,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "2 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 0 la ventaja). Más cercano: Martin Landaluce (modelo 62 %, ventaja -6.5 %, cuota 1.45), falla: el modelo marca «no apostar», ventaja -6.5 % < 3 %.",
+   "updated": "2026-12-11 01:00 UTC"
   }
  }
 }
