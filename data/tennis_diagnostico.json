@@ -8008,6 +8008,45 @@
    "source": "pipeline",
    "summary": "2 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (1 cumplen la probabilidad, 2 la ventaja). Más cercano: Joel Schwaerzler (modelo 48 %, ventaja +5.7 %, cuota 2.37), falla: probabilidad 48 % < 61 %.",
    "updated": "2026-12-11 17:00 UTC"
+  },
+  "2026-12-12": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.0205,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 61 % < 61 %",
+        "ventaja -2.1 % < 3 %"
+       ],
+       "model_prob": 0.6084,
+       "name": "Martin Landaluce",
+       "price": 1.59,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.0494,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 39 % < 61 %",
+        "ventaja -4.9 % < 3 %"
+       ],
+       "model_prob": 0.3931,
+       "name": "Rei Sakamoto",
+       "price": 2.26,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Martin Landaluce vs Rei Sakamoto",
+     "time": "2026-12-12 18:00:00+00:00"
+    }
+   ],
+   "n_matches": 1,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 0 la ventaja). Más cercano: Martin Landaluce (modelo 61 %, ventaja -2.1 %, cuota 1.59), falla: el modelo marca «no apostar», probabilidad 61 % < 61 %, ventaja -2.1 % < 3 %.",
+   "updated": "2026-12-12 01:04 UTC"
   }
  }
 }
