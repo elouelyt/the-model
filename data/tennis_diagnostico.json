@@ -8049,12 +8049,41 @@
    "updated": "2026-12-12 01:04 UTC"
   },
   "2026-12-15": {
-   "matches": [],
-   "n_matches": 0,
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": 0.0342,
+       "fails": [
+        "probabilidad 54 % < 61 %"
+       ],
+       "model_prob": 0.5418,
+       "name": "Frances Tiafoe",
+       "price": 1.97,
+       "signal": "marginal"
+      },
+      {
+       "edge": -0.1036,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 46 % < 61 %",
+        "ventaja -10.4 % < 3 %"
+       ],
+       "model_prob": 0.4582,
+       "name": "Tommy Paul",
+       "price": 1.78,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Frances Tiafoe vs Tommy Paul",
+     "time": "2026-12-16 00:00:00+00:00"
+    }
+   ],
+   "n_matches": 1,
    "pick": null,
    "source": "pipeline",
-   "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
-   "updated": "2026-12-15 04:23 UTC"
+   "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 1 la ventaja). Más cercano: Frances Tiafoe (modelo 54 %, ventaja +3.4 %, cuota 1.97), falla: probabilidad 54 % < 61 %.",
+   "updated": "2026-12-15 17:01 UTC"
   }
  }
 }
