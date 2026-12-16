@@ -1,7 +1,9 @@
-"""H2H agent — computes head-to-head records from the Sackmann ATP dataset.
+"""H2H agent — computes head-to-head records from the Tennismylife TML-Database ATP dataset.
 
-Downloads the last N years of ATP match results from the public JeffSackmann/tennis_atp
-GitHub repository and computes H2H win counts for any two players, overall and by surface.
+Downloads the last N years of ATP match results from the public Tennismylife/TML-Database
+GitHub repository (one CSV per year, same columns as the old JeffSackmann/tennis_atp files,
+which no longer exist on GitHub) and computes H2H win counts for any two players, overall
+and by surface.
 
 Data is downloaded once per process and cached in-memory for the full pipeline run.
 Retirements, walkovers, and defaults are excluded from H2H counts.
@@ -10,6 +12,7 @@ Retirements, walkovers, and defaults are excluded from H2H counts.
 import difflib
 import io
 import logging
+from datetime import date
 from functools import lru_cache
 
 import pandas as pd
@@ -17,10 +20,9 @@ import requests
 
 logger = logging.getLogger(__name__)
 
-_SACKMANN_BASE = (
-    "https://raw.githubusercontent.com/JeffSackmann/tennis_atp/master/atp_matches_{year}.csv"
-)
-_YEARS = [2021, 2022, 2023, 2024, 2025]
+_SACKMANN_BASE = "https://raw.githubusercontent.com/Tennismylife/TML-Database/master/{year}.csv"
+# The current year is included: its CSV may not exist yet in January (404 is handled below).
+_YEARS = list(range(2021, date.today().year + 1))
 _TIMEOUT = 15
 
 # Sackmann surface values → our canonical surface strings

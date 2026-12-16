@@ -90,6 +90,7 @@ Nested JSON flattened with Pandas, schema confirmed via EDA (see `docs/MIAMI_OPE
 
 **Logistic regression model:** `scripts/train_model.py` trains on 18,043 matches (2018–2024), serializes to `models/lr_model.json` (coefficients + scaler params). `src/agents/model_agent.py` applies the model with plain Python — no sklearn at inference time. CV accuracy 63.7% ± 0.5%.
 
+**Key lesson (16/12, H2H):** el repo JeffSackmann/tennis_atp desapareció de GitHub (404) y el H2H salía vacío sin avisar desde noviembre. `h2h_agent.py` usa ahora `Tennismylife/TML-Database` (`{year}.csv`, mismas columnas, sin licencia declarada). Siguen apuntando a Sackmann: `scripts/train_model.py` y la fuente 5 de `scripts/check_results.py`.
 **Key lesson from Sprint 6:** Serialize ML models as JSON (coefficients + scaler params), not as pickle files. JSON is human-readable, version-control friendly, and eliminates sklearn as a runtime dependency. Load and apply with `math.exp` + dot product — no framework needed.
 **Key lesson from Sprint 6:** For symmetric binary classification (who wins a match has no inherent home/away), mirror each training example: create two rows per match (home=winner, label=1) and (home=loser, label=0). This prevents the model from learning a spurious home-field advantage.
 **Key lesson from Sprint 6:** Log-compress skewed ratio features before training. `log(pts_A / pts_B)` is approximately normally distributed; raw `pts_A / pts_B` has extreme outliers that dominate gradient updates.
