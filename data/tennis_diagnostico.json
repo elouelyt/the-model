@@ -8084,6 +8084,14 @@
    "source": "pipeline",
    "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 1 la ventaja). Más cercano: Frances Tiafoe (modelo 54 %, ventaja +3.4 %, cuota 1.97), falla: probabilidad 54 % < 61 %.",
    "updated": "2026-12-15 17:01 UTC"
+  },
+  "2026-12-16": {
+   "matches": [],
+   "n_matches": 0,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
+   "updated": "2026-12-16 03:25 UTC"
   }
  }
 }
