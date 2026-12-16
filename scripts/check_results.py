@@ -8,7 +8,7 @@ Source priority:
                                                 runners and residential IPs alike as of 2026-09) —
                                                 kept as a cheap fallback in case that ever changes
   4. ESPN ATP scoreboard API                 — covers ATP 250/500/1000 only (no Challengers)
-  5. JeffSackmann/tennis_atp CSV             — covers ALL ATP + Challengers, but only past years
+  5. Tennismylife/TML-Database CSV            — covers ALL ATP + Challengers, but only past years
                                                 (current-year file isn't published by the repo yet)
 
 Run daily in GitHub Actions BEFORE generate_html.py.
@@ -382,17 +382,15 @@ def _player_matches_name(player: str, name: str) -> bool:
 
 
 def _fetch_sackmann_matches(year: int) -> list[dict]:
-    """Download JeffSackmann/tennis_atp atp_matches_{year}.csv. Cached per process.
+    """Download Tennismylife/TML-Database {year}.csv (Sackmann format). Cached per process.
 
-    Covers ALL ATP Tour + Challenger matches. Updated by Sackmann within ~48h of play.
+    Replaces JeffSackmann/tennis_atp, which no longer exists on GitHub. The CSV for the
+    current year can lag behind real play (it was last updated mid-January in 2026).
     tourney_date column = tournament start date (Monday), NOT individual match date.
     """
     if year in _sackmann_cache:
         return _sackmann_cache[year]
-    url = (
-        f"https://raw.githubusercontent.com/JeffSackmann/tennis_atp/master/"
-        f"atp_matches_{year}.csv"
-    )
+    url = f"https://raw.githubusercontent.com/Tennismylife/TML-Database/master/{year}.csv"
     try:
         resp = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
         resp.raise_for_status()
@@ -467,7 +465,7 @@ def fetch_player_result(player: str, pred_date_str: str, tournament: str = "ATP 
       1. The Odds API scores  (our API key, ≤3 days, reliable)
       2. Sofascore            (unofficial API, full ATP history, typically not blocked)
       3. ESPN ATP scoreboard  (free, sometimes blocked by GitHub Actions IPs)
-      4. Sackmann CSV         (all history, past years only — 404 for current year)
+      4. TML-Database CSV     (all history, past years only — 404 for current year)
     """
     # --- Source 1: The Odds API scores ---
     result = _fetch_odds_result(player, pred_date_str)
@@ -524,7 +522,7 @@ def fetch_player_result(player: str, pred_date_str: str, tournament: str = "ATP 
         logger.info("[espn] %s → %s (match at %s)", player, best[1].upper(), best[0].date())
         return best[1]
 
-    # --- Source 5: Sackmann CSV (past years; current year gives 404) ---
+    # --- Source 5: TML-Database CSV (past years; current year may lag or 404) ---
     return _fetch_sackmann_result(player, pred_date_str)
 
 

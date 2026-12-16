@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Train logistic regression on Sackmann ATP match data and serialize to JSON.
+"""Train logistic regression on TML-Database ATP match data and serialize to JSON.
 
-Downloads historical ATP match data from JeffSackmann/tennis_atp, builds a
+Downloads historical ATP match data from Tennismylife/TML-Database (same columns as the
+old JeffSackmann/tennis_atp files, which no longer exist on GitHub), builds a
 symmetric feature matrix, trains LogisticRegression, and writes coefficients
 to models/lr_model.json.
 
@@ -33,9 +34,7 @@ from sklearn.preprocessing import StandardScaler
 logging.basicConfig(level=logging.INFO, format="%(asctime)s — %(levelname)s — %(message)s")
 logger = logging.getLogger(__name__)
 
-_SACKMANN_BASE = (
-    "https://raw.githubusercontent.com/JeffSackmann/tennis_atp/master/atp_matches_{year}.csv"
-)
+_SACKMANN_BASE = "https://raw.githubusercontent.com/Tennismylife/TML-Database/master/{year}.csv"
 _TRAIN_YEARS = list(range(2018, 2025))
 _COLS = [
     "winner_rank", "loser_rank",
