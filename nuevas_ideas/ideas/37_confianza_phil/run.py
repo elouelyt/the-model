@@ -23,6 +23,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 BANDS = (0.03, 0.05, 0.10)
+FORWARD_FROM = "2026-12-17"   # the >= 3 pp hypothesis was found on data up to 2026-12-16; only later days can confirm it
+MIN_GAP = 0.03
+MIN_BETS = 200
 
 
 def tennis() -> list[dict]:
@@ -131,6 +134,40 @@ def section(name: str, rows: list[dict], bet_rule) -> list[str]:
     return out
 
 
+def roi_diff_ci(a: list[dict], b: list[dict], n: int = 1000) -> tuple[float, float]:
+    """95 % bootstrap interval of ROI(a) - ROI(b)."""
+    rng = random.Random(42)
+    sims = sorted(roi(rng.choices(a, k=len(a))) - roi(rng.choices(b, k=len(b))) for _ in range(n))
+    return sims[int(0.025 * n)], sims[int(0.975 * n)]
+
+
+def forward(name: str, rows: list[dict], bet_rule) -> list[str]:
+    """Out-of-sample check of the 'edge >= 3 pp' rule, only on days after it was found."""
+    bets = [r for r in rows if r["date"] >= FORWARD_FROM and bet_rule(r)]
+    small = [r for r in bets if r["p"] - r["m"] < MIN_GAP]
+    big = [r for r in bets if r["p"] - r["m"] >= MIN_GAP]
+    days = sorted({r["date"] for r in bets})
+    out = [f"### {name}\n",
+           f"{len(bets)} apuestas en {len(days)} días" + (f" ({days[0]} a {days[-1]})" if days else "") + ".\n",
+           "| Ventaja | Apuestas | Aciertos | ROI | IC 95 % ROI |", "|---|---|---|---|---|"]
+    for label, g in (("< 3 pp", small), (">= 3 pp", big)):
+        ci = roi_ci(g)
+        hits = sum(r["won"] for r in g)
+        out.append(f"| {label} | {len(g)} | {f'{hits / len(g):.0%}' if g else '—'} | {pct(roi(g))} | "
+                   f"{'—' if not ci else pct(ci[0]) + ' a ' + pct(ci[1])} |")
+    if len(small) < MIN_BETS or len(big) < MIN_BETS:
+        verdict = f"**Esperando datos** (hacen falta {MIN_BETS} apuestas en cada grupo)."
+    else:
+        lo_s, hi_s = roi_ci(small)
+        lo_d, _ = roi_diff_ci(big, small)
+        checks = [hi_s < 0, roi(big) >= 0, lo_d > 0]
+        verdict = ("**CUMPLE**: proponer la regla como familia de papel en producción." if all(checks) else
+                   "**NO CUMPLE**: " + ", ".join(t for t, ok in zip(
+                       ("< 3 pp no pierde con seguridad", ">= 3 pp pierde", "la diferencia puede ser casualidad"),
+                       checks) if not ok) + ".")
+    return out + ["", "Veredicto: " + verdict + "\n"]
+
+
 def main() -> None:
     sets = [("Tenis (pick individual, mercado = media de casas)", tennis(), lambda r: True),
             ("NBA props (mercado = 1/cuota de Stake)", props(ROOT / "data" / "nba_analysis.json"), lambda r: r["p"] * r["odds"] > 1),
@@ -146,6 +183,14 @@ def main() -> None:
         if rows:
             _, _, z = z_score(rows, "p")
             print(f"[37] {name.split(' (')[0]}: n={len(rows)} z modelo {z:+.2f}")
+    lines += [f"## Prueba fuera de muestra: ventaja >= 3 pp (solo desde {FORWARD_FROM})\n",
+              "La hipótesis salió de mirar los datos hasta el 16/12, así que solo cuentan los días posteriores. "
+              "Apuestas = piernas con EV > 0 a la cuota de Stake; ventaja = prob. justa − 1/cuota de Stake. "
+              f"Criterio fijado el 16/12: con >= {MIN_BETS} apuestas en cada grupo, (1) el IC 95 % del ROI de < 3 pp "
+              "entero por debajo de 0, (2) ROI de >= 3 pp >= 0 y (3) el IC 95 % de la diferencia de ROI entero por "
+              "encima de 0. Tenis no entra: sus picks ya exigen >= 3 pp.\n"]
+    for name, rows, rule in sets[1:]:
+        lines += forward(name.split(" (")[0], rows, rule)
     (HERE / "RESULTADO.md").write_text("\n".join(lines), encoding="utf-8")
 
 

@@ -83,3 +83,29 @@ Por tamaño de la desviación |modelo − mercado|:
 | >=10 pp | 353 | -111 % | -0.0047 | 48 | 44% | +9,7 % | -23,7 % a +46,0 % |
 
 Estabilidad: 1.ª mitad (n=2836): recorte ± 5 pp -0.0004 [-0.0011, +0.0003] · 2.ª mitad (n=4004): recorte ± 5 pp -0.0004 [-0.0010, +0.0002]
+
+## Prueba fuera de muestra: ventaja >= 3 pp (solo desde 2026-12-17)
+
+La hipótesis salió de mirar los datos hasta el 16/12, así que solo cuentan los días posteriores. Apuestas = piernas con EV > 0 a la cuota de Stake; ventaja = prob. justa − 1/cuota de Stake. Criterio fijado el 16/12: con >= 200 apuestas en cada grupo, (1) el IC 95 % del ROI de < 3 pp entero por debajo de 0, (2) ROI de >= 3 pp >= 0 y (3) el IC 95 % de la diferencia de ROI entero por encima de 0. Tenis no entra: sus picks ya exigen >= 3 pp.
+
+### NBA props
+
+0 apuestas en 0 días.
+
+| Ventaja | Apuestas | Aciertos | ROI | IC 95 % ROI |
+|---|---|---|---|---|
+| < 3 pp | 0 | — | — | — |
+| >= 3 pp | 0 | — | — | — |
+
+Veredicto: **Esperando datos** (hacen falta 200 apuestas en cada grupo).
+
+### NFL props
+
+0 apuestas en 0 días.
+
+| Ventaja | Apuestas | Aciertos | ROI | IC 95 % ROI |
+|---|---|---|---|---|
+| < 3 pp | 0 | — | — | — |
+| >= 3 pp | 0 | — | — | — |
+
+Veredicto: **Esperando datos** (hacen falta 200 apuestas en cada grupo).
