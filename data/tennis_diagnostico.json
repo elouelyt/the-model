@@ -8130,6 +8130,14 @@
    "source": "pipeline",
    "summary": "1 partido: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (0 cumplen la probabilidad, 0 la ventaja). Más cercano: Gulin, Svyatoslav (modelo 49 %, ventaja +1.6 %, cuota 2.09), falla: probabilidad 49 % < 61 %, ventaja +1.6 % < 3 %.",
    "updated": "2026-12-17 17:00 UTC"
+  },
+  "2026-12-18": {
+   "matches": [],
+   "n_matches": 0,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "La API de cuotas no devolvió ningún partido de ATP ese día (no hay torneo activo o no hay cuotas).",
+   "updated": "2026-12-18 14:38 UTC"
   }
  }
 }
