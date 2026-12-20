@@ -8288,6 +8288,156 @@
    "source": "pipeline",
    "summary": "5 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (3 cumplen la probabilidad, 3 la ventaja). Más cercano: Tomas Martin Etcheverry (modelo 50 %, ventaja +8.0 %, cuota 2.38), falla: probabilidad 50 % < 61 %.",
    "updated": "2026-12-19 17:01 UTC"
+  },
+  "2026-12-20": {
+   "matches": [
+    {
+     "players": [
+      {
+       "edge": -0.1251,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 54 % < 61 %",
+        "ventaja -12.5 % < 3 %"
+       ],
+       "model_prob": 0.5372,
+       "name": "Dino Prizmic",
+       "price": 1.51,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0841,
+       "fails": [
+        "probabilidad 48 % < 61 %"
+       ],
+       "model_prob": 0.4841,
+       "name": "Alexander Shevchenko",
+       "price": 2.5,
+       "signal": "value_bet"
+      }
+     ],
+     "teams": "Dino Prizmic vs Alexander Shevchenko",
+     "time": "2027-01-01 02:00:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0017,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -0.2 % < 3 %"
+       ],
+       "model_prob": 0.723,
+       "name": "Hubert Hurkacz",
+       "price": 1.38,
+       "signal": "no_bet"
+      },
+      {
+       "edge": -0.047,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 29 % < 61 %",
+        "ventaja -4.7 % < 3 %"
+       ],
+       "model_prob": 0.2864,
+       "name": "Kym, Jerome",
+       "price": 3.0,
+       "signal": "no_bet"
+      }
+     ],
+     "teams": "Hubert Hurkacz vs Kym, Jerome",
+     "time": "2027-01-01 10:10:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.068,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -6.8 % < 3 %",
+        "cuota 1.21 < 1.30"
+       ],
+       "model_prob": 0.7584,
+       "name": "Arthur Fils",
+       "price": 1.21,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0519,
+       "fails": [
+        "probabilidad 28 % < 61 %"
+       ],
+       "model_prob": 0.2845,
+       "name": "Arthur Fery",
+       "price": 4.3,
+       "signal": "value_bet"
+      }
+     ],
+     "teams": "Arthur Fils vs Arthur Fery",
+     "time": "2027-01-02 00:40:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.0677,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "ventaja -6.8 % < 3 %"
+       ],
+       "model_prob": 0.6316,
+       "name": "Jiri Lehecka",
+       "price": 1.43,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.023,
+       "fails": [
+        "probabilidad 39 % < 61 %",
+        "ventaja +2.3 % < 3 %"
+       ],
+       "model_prob": 0.3867,
+       "name": "Stefanos Tsitsipas",
+       "price": 2.75,
+       "signal": "marginal"
+      }
+     ],
+     "teams": "Jiri Lehecka vs Stefanos Tsitsipas",
+     "time": "2027-01-02 07:40:00+00:00"
+    },
+    {
+     "players": [
+      {
+       "edge": -0.1281,
+       "fails": [
+        "el modelo marca «no apostar»",
+        "probabilidad 51 % < 61 %",
+        "ventaja -12.8 % < 3 %"
+       ],
+       "model_prob": 0.513,
+       "name": "Alexander Blockx",
+       "price": 1.56,
+       "signal": "no_bet"
+      },
+      {
+       "edge": 0.0804,
+       "fails": [
+        "probabilidad 50 % < 61 %"
+       ],
+       "model_prob": 0.5006,
+       "name": "Tomas Martin Etcheverry",
+       "price": 2.38,
+       "signal": "value_bet"
+      }
+     ],
+     "teams": "Alexander Blockx vs Tomas Martin Etcheverry",
+     "time": "2027-01-02 23:30:00+00:00"
+    }
+   ],
+   "n_matches": 5,
+   "pick": null,
+   "source": "pipeline",
+   "summary": "5 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (3 cumplen la probabilidad, 3 la ventaja). Más cercano: Tomas Martin Etcheverry (modelo 50 %, ventaja +8.0 %, cuota 2.38), falla: probabilidad 50 % < 61 %.",
+   "updated": "2026-12-20 14:01 UTC"
   }
  }
 }
