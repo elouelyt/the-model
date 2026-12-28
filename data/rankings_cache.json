@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T06:00:30.946667+00:00",
+  "timestamp": "2026-12-28T06:00:31.732417+00:00",
   "source": "ESPN Core API (ATP + WTA)",
   "player_count": 150,
   "rankings": {
@@ -539,13 +539,13 @@
       "rank": 134,
       "points": 431
     },
-    "Moise Kouame": {
+    "Gustavo Heide": {
       "rank": 135,
       "points": 429
     },
-    "Gustavo Heide": {
+    "Moise Kouame": {
       "rank": 136,
-      "points": 429
+      "points": 427
     },
     "Grigor Dimitrov": {
       "rank": 137,
