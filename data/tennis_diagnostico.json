@@ -8802,25 +8802,25 @@
     {
      "players": [
       {
-       "edge": -0.205,
+       "edge": -0.2044,
        "fails": [
         "el modelo marca «no apostar»",
         "probabilidad 50 % < 61 %",
-        "ventaja -20.5 % < 3 %"
+        "ventaja -20.4 % < 3 %"
        ],
-       "model_prob": 0.5042,
+       "model_prob": 0.4998,
        "name": "Carlos Alcaraz",
-       "price": 1.41,
+       "price": 1.42,
        "signal": "no_bet"
       },
       {
-       "edge": 0.1904,
+       "edge": 0.1926,
        "fails": [
         "probabilidad 54 % < 61 %"
        ],
-       "model_prob": 0.5413,
+       "model_prob": 0.5374,
        "name": "Alexander Zverev",
-       "price": 2.85,
+       "price": 2.9,
        "signal": "value_bet"
       }
      ],
@@ -9002,7 +9002,7 @@
    "pick": null,
    "source": "pipeline",
    "summary": "7 partidos: ningún jugador cumple a la vez probabilidad ≥ 61 % y ventaja ≥ 3 % (3 cumplen la probabilidad, 4 la ventaja). Más cercano: Hubert Hurkacz (modelo 72 %, ventaja +0.6 %, cuota 1.40), falla: ventaja +0.6 % < 3 %.",
-   "updated": "2026-12-29 16:10 UTC"
+   "updated": "2026-12-29 17:01 UTC"
   }
  }
 }
